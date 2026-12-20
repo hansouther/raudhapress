@@ -52,7 +52,7 @@ const Hero = ({ s }) => (
         </div>
       </motion.div>
       <motion.div {...fade(0.15)} className="relative lg:col-span-7">
-        <img src="/images/hero.jpg" alt="Mesin cetak" className="aspect-[4/3] w-full object-cover" />
+        <img src="/images/buku.jpeg" alt="Mesin cetak" className="aspect-[4/3] w-full object-cover" />
         <div className="absolute -bottom-6 left-6 max-w-xs border border-paper-300 bg-white p-5 shadow-xl md:-left-10">
           <p className="eyebrow mb-1">Pantau Real-time</p>
           <p className="text-sm text-ink-700">Desain → Cetak → Finishing → Pengiriman. Semua terlihat di portal pembeli.</p>
